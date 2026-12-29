@@ -1,4 +1,4 @@
-# [DESOVE]
+# DESOVE 𓆉
 ### Nombre y carné de los integrantes: Kimberly Padilla Torrez 208820747
 
 
